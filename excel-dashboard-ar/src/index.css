@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  direction: rtl;
+  font-family: 'Cairo', sans-serif;
+  background: linear-gradient(135deg, #f0fdfa 0%, #f8fafc 100%);
+}
+
+.glass {
+  background: rgba(255,255,255,0.8);
+  backdrop-filter: blur(10px);
+}
+
+.table-row:hover {
+  background: rgba(20,184,166,0.08);
+  transition: .3s;
+}
